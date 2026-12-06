@@ -1,0 +1,27 @@
+{
+  "name": "Rapid Iptv",
+  "short_name": "Rapid",
+  "description": "Stream 55,000+ live channels and 200,000+ VOD in 4K or 8K. Try Rapid Iptv free for 24 hours and start watching your favorites today. Try it free for 24 hours.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080a",
+  "theme_color": "#29AB87",
+  "icons": [
+    {
+      "src": "assets/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
