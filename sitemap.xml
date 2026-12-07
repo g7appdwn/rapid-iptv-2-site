@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://rapidtv.shop/</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-07</lastmod>
     </url>
     <url>
         <loc>https://rapidtv.shop/guides.html</loc>
@@ -10,7 +10,7 @@
     </url>
     <url>
         <loc>https://rapidtv.shop/about.html</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-07</lastmod>
     </url>
     <url>
         <loc>https://rapidtv.shop/what-are-epg-categories-in-iptv-and-how-to-use-them.html</loc>
@@ -18,6 +18,10 @@
     </url>
     <url>
         <loc>https://rapidtv.shop/fix-rapid-heartbeat-while-streaming-iptv.html</loc>
+        <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+        <loc>https://rapidtv.shop/how-to-fast-forward-on-rapid-iptv-step-by-step-guide.html</loc>
         <lastmod>2026-12-07</lastmod>
     </url>
 </urlset>
